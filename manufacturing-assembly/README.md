@@ -334,8 +334,7 @@ something the schema can't say yet, tell me, and change the schema first.
   into a package of their own that both processes import, and do it before you publish, since moving a thing changes
   its address.
 - **Quantities**, such as two bearings or eight bolts, take a little more: ask Claude Code to model what a step
-  consumes as a line holding a component and its quantity. As of CLI 8.25.0, a component's page doesn't yet list the
-  steps that consume it through such a line, though a tool's page lists the steps that use it.
+  consumes as a line holding a component and its quantity.
 - **Steps that can happen in any order**, or at once, are steps that the same step leads to, as `final-true` leads to
   two.
 - **When the schema can't say something**, such as a torque setting or a quality check's tolerance, that's the model
